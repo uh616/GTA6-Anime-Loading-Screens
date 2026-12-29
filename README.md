@@ -9,7 +9,7 @@
 [![Game](https://img.shields.io/badge/GTA_VI-1.0.2.1-40e0d0?style=for-the-badge)](https://6i6.lol/gta6)
 [![Boosty](https://img.shields.io/badge/Boosty-616_Modpack-48eba8?style=for-the-badge)](https://boosty.to/6i6)
 
-**Replaces ALL 37 GTA VI loading screens (`loading_screen_00` – `loading_screen_36`, 39 unique characters) with crisp Zenless Zone Zero / Honkai: Star Rail style anime illustrations — preserving native multi-layer parallax backgrounds, lighting, and smooth animations.**
+**Replaces ALL 37 GTA VI loading screens (`loading_screen_00` – `loading_screen_36`, 39 unique characters) with crisp cel-shaded anime splash illustrations — preserving native multi-layer parallax backgrounds, lighting, and smooth animations.**
 
 [**Download Pack (`85.8 MB`)**](https://github.com/uh616/GTA6-Anime-Loading-Screens/releases/latest) · [**Interactive Map (`6i6.lol/gta6`)**](https://6i6.lol/gta6) · [**Auto Skillcheck & Auto-Gym**](https://github.com/uh616/GTA6-Auto-Skillcheck) · [**Full 616 Modpack (`Boosty`)**](https://boosty.to/6i6)
 
@@ -62,7 +62,7 @@ Run **`Uninstall_Anime_Loading_Screens.cmd`** or delete `mods\stream\anime_loadi
 
 ## Checksum (SHA-256)
 
-- **`GTA6-Anime-Loading-Screens-v1.0.0.zip` (`85.78 MB`):** `1156C4A0EB3B216EB40075A1A3090F79512811C9E5DEC1AB0C293C0CB50AB22C`
+- **`GTA6-Anime-Loading-Screens-v1.0.0.zip` (`85.78 MB`):** `CA005B4CC365C9C5593F9014FC51179D7F456AD8CA0CFCD11055B94517537C77`
 
 ---
 
